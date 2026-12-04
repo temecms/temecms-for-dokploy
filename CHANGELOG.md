@@ -2,6 +2,10 @@
 
 The template has its own version, shown on Dokploy's template list; every change other than to its documentation is a new version. New sites install from this repository's main branch, so a version is live the day it lands. Each entry says whether the compose file changed. A site made from the template keeps the compose file it was made with until Teme's updater replaces it, which it does only for a file listed in `compose-hashes.json`.
 
+## 1.0.15 — 2026-12-04
+
+- Installs Teme 1.12.0.
+
 ## 1.0.14 — 2026-12-03
 
 - Installs Teme 1.10.0.
