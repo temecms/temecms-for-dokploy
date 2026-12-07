@@ -2,8 +2,8 @@
     {
         "id": "teme",
         "name": "TemeCMS",
-        "version": "1.0.17",
-        "description": "A content management system built on Laravel and PostgreSQL: posts, pages, media, themes and plugins, with its own database, queue workers, scheduler and an Update button in the admin. Installs Teme 1.17.2.",
+        "version": "1.0.18",
+        "description": "A content management system built on Laravel and PostgreSQL: posts, pages, media, themes and plugins, with its own database, queue workers, scheduler and an Update button in the admin. Installs Teme 1.19.1.",
         "logo": "teme.svg",
         "links": {
             "github": "https://github.com/temecms/teme",
