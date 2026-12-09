@@ -2,6 +2,12 @@
 
 The template has its own version, shown on Dokploy's template list; every change other than to its documentation is a new version. New sites install from this repository's main branch, so a version is live the day it lands. Each entry says whether the compose file changed. A site made from the template keeps the compose file it was made with until Teme's updater replaces it, which it does only for a file listed in `compose-hashes.json`.
 
+## 1.0.20 — 2026-12-08
+
+### Changed (the compose file did not change)
+
+- New sites get `TRUSTED_PROXIES=private,cloudflare` on the Environment tab, so Teme sees visitors' real addresses (for comments, sign-in limits and the security log) instead of the proxy's. A site behind Traefik alone can change it to `private`. An existing site can add the line itself and redeploy.
+
 ## 1.0.19 — 2026-12-08
 
 - Installs Teme 1.19.5.
