@@ -2,6 +2,12 @@
 
 The template has its own version, shown on Dokploy's template list; every change other than to its documentation is a new version. New sites install from this repository's main branch, so a version is live the day it lands. Each entry says whether the compose file changed. A site made from the template keeps the compose file it was made with until Teme's updater replaces it, which it does only for a file listed in `compose-hashes.json`.
 
+## 1.0.23 — 2026-12-10
+
+### Changed (the compose file changed)
+
+- `web` no longer pins 10 PHP workers. Teme 1.23.1 works them out from `web`'s memory limit: 6 in the default 1g, more when you raise `TEME_WEB_MEMORY`. A `PHP_FPM_PM_MAX_CHILDREN` you add on the Environment tab still wins. Existing sites get the new compose file at their next update.
+
 ## 1.0.22 — 2026-12-10
 
 - Installs Teme 1.23.1.
