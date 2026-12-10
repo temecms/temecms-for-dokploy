@@ -34,9 +34,6 @@ x-teme-environment: &teme-environment
     PAGE_CACHE_DRIVER: static
     TEME_IMAGE_REPOSITORY: ${TEME_IMAGE_REPOSITORY:-}
     TEME_EXTENSIONS_PATH: /var/teme/extensions
-    # PHP-FPM's workers in web, sized to web's memory: about 80 MB each, so
-    # 10 fit in 1g. Raise it with TEME_WEB_MEMORY (for example 20 for 2g).
-    PHP_FPM_PM_MAX_CHILDREN: ${PHP_FPM_PM_MAX_CHILDREN:-10}
     # Kept out of every Teme part, even when the Environment tab holds them:
     # the database's own password, and Dokploy's key, which only the updater uses.
     POSTGRES_PASSWORD: ''

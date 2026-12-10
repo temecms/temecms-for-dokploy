@@ -106,7 +106,7 @@ Each part's CPU and memory limit is a setting too, with these defaults:
 | `installer` | `TEME_INSTALLER_CPUS=0.5` | `TEME_INSTALLER_MEMORY=1g` |
 | `updater` | `TEME_UPDATER_CPUS=0.25` | `TEME_UPDATER_MEMORY=256m` |
 
-A part never swaps: at its memory limit, a process in it is stopped instead, so it can't slow the other sites on the server. `web` starts at most `PHP_FPM_PM_MAX_CHILDREN` PHP workers (10, which fit in 1g); when you raise `TEME_WEB_MEMORY`, raise it too, about 10 for each gigabyte.
+A part never swaps: at its memory limit, a process in it is stopped instead, so it can't slow the other sites on the server. Teme works out how many PHP workers `web` runs from its memory limit (6 in 1g, more as you raise `TEME_WEB_MEMORY`). To choose the number yourself, add `PHP_FPM_PM_MAX_CHILDREN` on the Environment tab.
 
 `TEME_GITHUB_TOKEN` is optional: a read-only token that raises GitHub's limit when Teme asks for new releases.
 
